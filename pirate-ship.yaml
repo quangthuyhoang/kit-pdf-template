@@ -1,0 +1,30 @@
+# Kit file for kit_template.py. Run:  uv run kit_template.py pirate-ship.yaml
+# Leave a value out (or set it to null) to keep what the source PDF already says.
+
+sources:                       # cut-sheet PDFs, in order. Add more to add pages of pieces.
+  - Cardboard_Pirate_Ship_Medium.pdf
+  # - file: Extra_Pieces.pdf
+  #   pages: [1, 2]            # only some pages of a file
+
+output: Cardboard_Pirate_Ship_Medium - Littel Lifts.pdf
+
+title: Pirate Ship model       # top line, before " · version of ..."
+version: null                  # null = keep the source's date, "now" = today, "" = hide it
+subtitle: null                 # second line, before " · page N of M"
+
+logo:
+  type: wordmark               # wordmark (Littel Lifts Kits) | image | none
+  # file: logo.png             # with type: image. PNG with transparency works best
+  height_mm: 8.5               # placed top right
+
+qr:
+  url: keep                    # keep = the source's QR code; or a URL, e.g. https://kits.littellifts.com/k/pirate-ship
+  size_mm: 11
+
+notes:                         # footer lines beside the QR code
+  - {text: "Print at Actual size / 100%, not Fit to page.", bold: true}
+  - {text: "Check the scale bar with a ruler.", gray: true}
+  - {text: "Outline at finished size, without kerf.", gray: true}
+  - {text: "Made with kits.littellifts.com"}
+
+scale_bars: true
